@@ -1,0 +1,5 @@
+name: CelHead
+version: '1.0'
+main: org.Shmegh1.celHead.CelHead
+api-version: '1.21'
+authors: [ Shmegh1 ]
